@@ -1,0 +1,1746 @@
+
+/* ==================================
+   FREQUENCY FESTIVAL
+   Main Stylesheet
+   ================================== */
+
+/* 1. COLOR PALETTE */
+
+:root {
+    --midnight-navy: #0B0D17;
+    --electric-lime: #85FF4F;
+    --holographic-purple: #A78BFA;
+    --electric-cyan: #00D9E8;
+    --pure-white: #FFFFFF;
+    --soft-lavender: #D8D2F0;
+    --surface-navy: #151927;
+}
+
+/* 2. GENERAL STYLES */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--midnight-navy);
+    color: var(--pure-white);
+    font-family: 'Inter', sans-serif;
+}
+
+/* 3. TYPOGRAPHY */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--soft-lavender);
+}
+
+/* 4. LINKS */
+
+a {
+    color: var(--electric-lime);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--electric-cyan);
+}
+
+/* ==================================
+   5. NAVIGATION BAR
+   ================================== */
+
+.frequency-navbar {
+    background-color: var(--midnight-navy);
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Logo */
+
+.frequency-logo {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation links */
+
+.frequency-navbar .nav-link {
+    color: var(--pure-white);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.frequency-navbar .nav-link:hover,
+.frequency-navbar .nav-link:focus {
+    color: var(--electric-lime);
+}
+
+/* Tickets button */
+
+.frequency-btn {
+    background-color: var(--electric-lime);
+    color: var(--midnight-navy);
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.frequency-btn:hover {
+    background-color: var(--holographic-purple);
+    color: var(--midnight-navy);
+}
+
+/* Hamburger menu */
+
+.frequency-navbar .navbar-toggler {
+    border: 1px solid var(--electric-lime);
+    padding: 8px 12px;
+}
+
+.frequency-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 2px rgba(133, 255, 79, 0.3);
+}
+
+.frequency-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 991.98px) {
+
+    .frequency-logo {
+        width: 170px;
+    }
+
+    .frequency-navbar .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .frequency-navbar .nav-link {
+        margin: 8px 0;
+    }
+
+    .frequency-navbar .frequency-btn {
+        margin-top: 12px;
+    }
+}
+
+/* ==================================
+   6. HERO SECTION
+   ================================== */
+
+.frequency-hero {
+    background-color: var(--midnight-navy);
+    min-height: calc(100vh - 90px);
+    display: flex;
+    align-items: center;
+    padding: 80px 0 35px;
+    overflow: hidden;
+}
+
+/* Left column */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-date {
+    color: var(--electric-lime);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+
+.hero-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 28px;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--soft-lavender);
+    max-width: 440px;
+    margin-bottom: 35px;
+}
+
+/* Hero buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-secondary-btn {
+    border: 1px solid var(--holographic-purple);
+    color: var(--pure-white);
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.hero-secondary-btn:hover {
+    background-color: var(--holographic-purple);
+    color: var(--midnight-navy);
+}
+
+/* Right column */
+
+.hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-artwork {
+    display: block;
+    width: 110%;
+    max-width: none;
+    height: auto;
+    object-fit: contain;
+    transform: translateX(4%);
+    filter: drop-shadow(0 0 25px rgba(167, 139, 250, 0.15));
+}
+
+
+/* Bottom information */
+
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 70px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-bottom span {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--soft-lavender);
+}
+
+/* ==================================
+   7. HERO RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+
+    .frequency-hero {
+        min-height: auto;
+        padding: 65px 0 30px;
+    }
+
+    .hero-title {
+        font-size: clamp(2.8rem, 8vw, 4.5rem);
+    }
+
+    .hero-visual {
+        margin-top: 20px;
+    }
+
+    .hero-artwork {
+        width: 100%;
+    max-width: 650px;
+    transform: none;
+}
+
+    .hero-bottom {
+        margin-top: 45px;
+    }
+
+/* Mobile Hero refinements */
+
+.hero-visual {
+    margin-top: 0;
+}
+
+.hero-artwork {
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+}
+
+.hero-buttons {
+    gap: 12px;
+}
+
+.hero-description {
+    margin-bottom: 24px;
+}
+
+}
+
+@media (max-width: 575.98px) {
+
+    .frequency-hero {
+        padding: 50px 0 25px;
+    }
+
+    .hero-date {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+    }
+
+    .hero-title {
+        font-size: clamp(2.7rem, 11vw, 3.8rem);
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .hero-bottom span {
+        font-size: 0.65rem;
+        letter-spacing: 1px;
+    }
+}
+
+/* ==================================
+   8. ABOUT SECTION
+   ================================== */
+
+.frequency-about {
+    background-color: var(--surface-navy);
+    padding: 110px 0;
+}
+
+/* Intro */
+
+.about-intro {
+    margin-bottom: 65px;
+}
+
+.section-label {
+    color: var(--electric-lime);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.about-title {
+    font-size: clamp(2.8rem, 5vw, 5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--pure-white);
+}
+
+.about-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--soft-lavender);
+    max-width: 520px;
+    margin-bottom: 20px;
+}
+
+/* Feature cards */
+
+.genre-card {
+    position: relative;
+    min-height: 270px;
+    background-color: var(--midnight-navy);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.genre-card:hover {
+    transform: translateY(-6px);
+}
+
+.genre-number {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.genre-content h3 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--pure-white);
+}
+
+.genre-content p {
+    font-size: 1rem;
+    margin-bottom: 0;
+    color: var(--soft-lavender);
+}
+
+/* Individual genre colors */
+
+.genre-electronic .genre-number {
+    color: var(--electric-cyan);
+}
+
+.genre-electronic:hover {
+    border-color: var(--electric-cyan);
+}
+
+.genre-hiphop .genre-number {
+    color: var(--electric-lime);
+}
+
+.genre-hiphop:hover {
+    border-color: var(--electric-lime);
+}
+
+.genre-alternative .genre-number {
+    color: var(--holographic-purple);
+}
+
+.genre-alternative:hover {
+    border-color: var(--holographic-purple);
+}
+
+/* ==================================
+   9. ABOUT RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+
+    .frequency-about {
+        padding: 80px 0;
+    }
+
+    .about-intro {
+        margin-bottom: 45px;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    .frequency-about {
+        padding: 65px 0;
+    }
+
+    .about-title {
+        font-size: 2.8rem;
+        letter-spacing: -1px;
+    }
+
+    .about-description {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .genre-card {
+        min-height: 210px;
+        padding: 25px;
+    }
+}
+
+/* ==================================
+   10. LINEUP SECTION
+   ================================== */
+
+.frequency-lineup {
+    background-color: var(--midnight-navy);
+    padding: 110px 0;
+}
+
+/* Section heading */
+
+.lineup-heading {
+    margin-bottom: 55px;
+}
+
+.lineup-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--pure-white);
+    margin-bottom: 20px;
+}
+
+.lineup-description {
+    font-size: 1.1rem;
+    color: var(--soft-lavender);
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+/* Artist cards */
+
+.artist-card {
+    height: 100%;
+}
+
+.artist-image {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--surface-navy);
+}
+
+.artist-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.artist-card:hover .artist-image img {
+    transform: scale(1.05);
+}
+
+/* Day label */
+
+.artist-day {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(11, 13, 23, 0.85);
+    color: var(--pure-white);
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Artist information */
+
+.artist-info {
+    padding: 22px 0;
+}
+
+.artist-genre {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.artist-genre.electronic {
+    color: var(--electric-cyan);
+}
+
+.artist-genre.hiphop {
+    color: var(--electric-lime);
+}
+
+.artist-genre.alternative {
+    color: var(--holographic-purple);
+}
+
+.artist-info h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+    font-weight: 700;
+    color: var(--pure-white);
+    margin: 0;
+}
+
+/* ==================================
+   11. LINEUP RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+    .frequency-lineup {
+        padding: 80px 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .frequency-lineup {
+        padding: 65px 0;
+    }
+
+    .lineup-heading {
+        margin-bottom: 35px;
+    }
+
+    .lineup-title {
+        font-size: 2.7rem;
+        letter-spacing: -1px;
+    }
+
+    .lineup-description {
+        font-size: 1rem;
+    }
+
+    .artist-image {
+        aspect-ratio: 3 / 4;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .artist-image img {
+        transition: none;
+    }
+
+    .artist-card:hover .artist-image img {
+        transform: none;
+    }
+}
+
+/* ==================================
+   12. TICKETS SECTION
+   ================================== */
+
+.frequency-tickets {
+    background-color: var(--surface-navy);
+    padding: 110px 0;
+}
+
+/* Section heading */
+
+.tickets-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.tickets-title {
+    font-size: clamp(2.5rem, 5vw, 4.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--pure-white);
+    margin-bottom: 20px;
+}
+
+.tickets-description {
+    font-size: 1.1rem;
+    color: var(--soft-lavender);
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* Ticket cards */
+
+.ticket-card {
+    position: relative;
+    background-color: var(--midnight-navy);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.ticket-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--holographic-purple);
+}
+
+/* Featured ticket */
+
+.ticket-featured {
+    border: 2px solid var(--electric-lime);
+}
+
+.ticket-featured:hover {
+    border-color: var(--electric-lime);
+}
+
+.ticket-badge {
+    position: absolute;
+    top: -15px;
+    right: 25px;
+    background-color: var(--electric-lime);
+    color: var(--midnight-navy);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+/* Ticket information */
+
+.ticket-type {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--holographic-purple);
+    margin-bottom: 20px;
+}
+
+.ticket-featured .ticket-type {
+    color: var(--electric-lime);
+}
+
+.ticket-top h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--pure-white);
+    margin-bottom: 20px;
+}
+
+.ticket-price {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: var(--pure-white);
+    line-height: 1.1;
+}
+
+.ticket-price span {
+    font-size: 1.1rem;
+    color: var(--soft-lavender);
+}
+
+.ticket-subtitle {
+    margin-top: 15px;
+    color: var(--soft-lavender);
+    font-size: 1rem;
+}
+
+/* Divider */
+
+.ticket-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.12);
+    margin: 30px 0;
+}
+
+/* Ticket benefits */
+
+.ticket-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 35px;
+}
+
+.ticket-features li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 18px;
+    color: var(--soft-lavender);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.ticket-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--electric-lime);
+    font-weight: 700;
+}
+
+/* Ticket buttons */
+
+.ticket-button {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    margin-top: auto;
+    transition: all 0.3s ease;
+}
+
+.ticket-button-outline {
+    border: 1px solid var(--holographic-purple);
+    color: var(--pure-white);
+}
+
+.ticket-button-outline:hover {
+    background-color: var(--holographic-purple);
+    color: var(--midnight-navy);
+}
+
+.ticket-button-primary {
+    background-color: var(--electric-lime);
+    color: var(--midnight-navy);
+}
+
+.ticket-button-primary:hover {
+    background-color: var(--holographic-purple);
+    color: var(--midnight-navy);
+}
+
+/* Disclaimer */
+
+.tickets-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--soft-lavender);
+    opacity: 0.75;
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+/* ==================================
+   13. TICKETS RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+    .frequency-tickets {
+        padding: 80px 0;
+    }
+
+    .ticket-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .frequency-tickets {
+        padding: 65px 0;
+    }
+
+    .tickets-heading {
+        margin-bottom: 45px;
+    }
+
+    .tickets-title {
+        font-size: 2.7rem;
+        letter-spacing: -1px;
+    }
+
+    .tickets-description {
+        font-size: 1rem;
+    }
+
+    .ticket-card {
+        padding: 28px;
+    }
+
+    .ticket-price {
+        font-size: 3.2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ticket-card {
+        transition: none;
+    }
+
+    .ticket-card:hover {
+        transform: none;
+    }
+}
+
+/* ==================================
+   14. SCHEDULE SECTION
+   ================================== */
+
+.frequency-schedule {
+    background-color: var(--midnight-navy);
+    padding: 110px 0;
+}
+
+/* Section heading */
+
+.schedule-heading {
+    margin-bottom: 50px;
+}
+
+.schedule-title {
+    font-size: clamp(2.5rem, 5vw, 4.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--pure-white);
+    margin-bottom: 20px;
+}
+
+.schedule-description {
+    font-size: 1.1rem;
+    color: var(--soft-lavender);
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+/* Bootstrap tabs */
+
+.schedule-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    padding-bottom: 20px;
+}
+
+.schedule-tabs .nav-link {
+    background-color: var(--surface-navy);
+    color: var(--soft-lavender);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 14px 28px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.schedule-tabs .nav-link:hover {
+    color: var(--electric-lime);
+    border-color: var(--electric-lime);
+}
+
+.schedule-tabs .nav-link.active {
+    background-color: var(--electric-lime);
+    color: var(--midnight-navy);
+    border-color: var(--electric-lime);
+}
+
+.schedule-tabs .nav-link:focus-visible {
+    outline: 2px solid var(--electric-cyan);
+    outline-offset: 3px;
+}
+
+/* Schedule rows */
+
+.schedule-event {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding: 30px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    transition: background-color 0.3s ease;
+}
+
+.schedule-event:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.event-time {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--pure-white);
+    min-width: 95px;
+    font-variant-numeric: tabular-nums;
+}
+
+.event-details h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--pure-white);
+    margin-bottom: 10px;
+}
+
+/* Event categories */
+
+.event-category {
+    position: relative;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding-left: 18px;
+    margin-bottom: 0;
+}
+
+.event-category::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: currentColor;
+}
+
+.event-general {
+    color: var(--soft-lavender);
+}
+
+.event-electronic {
+    color: var(--electric-cyan);
+}
+
+.event-hiphop {
+    color: var(--electric-lime);
+}
+
+.event-alternative {
+    color: var(--holographic-purple);
+}
+
+/* Schedule disclaimer */
+
+.schedule-note {
+    font-size: 0.8rem;
+    color: var(--soft-lavender);
+    opacity: 0.75;
+    line-height: 1.7;
+    margin-top: 35px;
+    max-width: 750px;
+}
+
+/* ==================================
+   15. SCHEDULE RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+    .frequency-schedule {
+        padding: 80px 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .frequency-schedule {
+        padding: 65px 0;
+    }
+
+    .schedule-heading {
+        margin-bottom: 35px;
+    }
+
+    .schedule-title {
+        font-size: 2.7rem;
+        letter-spacing: -1px;
+    }
+
+    .schedule-description {
+        font-size: 1rem;
+    }
+
+    .schedule-tabs {
+        gap: 10px;
+    }
+
+    .schedule-tabs .nav-item {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .schedule-tabs .nav-link {
+        width: 100%;
+        padding: 12px 8px;
+        font-size: 0.7rem;
+        letter-spacing: 0;
+    }
+
+    .schedule-event {
+        gap: 18px;
+        padding: 25px 0;
+        align-items: flex-start;
+    }
+
+    .event-time {
+        font-size: 1.3rem;
+        min-width: 65px;
+    }
+
+    .event-details {
+        min-width: 0;
+    }
+
+    .event-details h3 {
+        font-size: 1.1rem;
+        overflow-wrap: anywhere;
+    }
+
+    .event-category {
+        font-size: 0.65rem;
+        letter-spacing: 0.5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .schedule-event,
+    .schedule-tabs .nav-link {
+        transition: none;
+    }
+}
+
+/* ==================================
+   16. GALLERY SECTION
+   ================================== */
+
+.frequency-gallery {
+    background-color: var(--surface-navy);
+    padding: 110px 0;
+}
+
+.gallery-heading {
+    margin-bottom: 50px;
+}
+
+.gallery-title {
+    font-size: clamp(2.5rem, 5vw, 4.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--pure-white);
+    margin-bottom: 20px;
+}
+
+.gallery-description {
+    font-size: 1.1rem;
+    color: var(--soft-lavender);
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+/* Main carousel */
+
+.frequency-carousel {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: var(--midnight-navy);
+}
+
+.frequency-carousel .carousel-item {
+    position: relative;
+}
+
+.gallery-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* Dark gradient for readable captions */
+
+.frequency-carousel .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(11, 13, 23, 0.9) 0%,
+        rgba(11, 13, 23, 0.15) 55%,
+        transparent 80%
+    );
+    pointer-events: none;
+}
+
+/* Image captions */
+
+.gallery-caption {
+    position: absolute;
+    bottom: 45px;
+    left: 55px;
+    right: 110px;
+    z-index: 2;
+}
+
+.gallery-counter {
+    display: block;
+    color: var(--electric-lime);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.gallery-caption h3 {
+    color: var(--pure-white);
+    font-size: clamp(1.7rem, 3vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.gallery-caption p {
+    color: var(--pure-white);
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+/* Carousel arrows */
+
+.gallery-control {
+    width: 8%;
+    z-index: 3;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-control:hover {
+    opacity: 1;
+}
+
+.gallery-control:focus-visible {
+    outline: 2px solid var(--electric-lime);
+    outline-offset: -4px;
+}
+
+/* Gallery thumbnails */
+
+.gallery-thumbnails {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-thumb {
+    position: relative;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: var(--midnight-navy);
+    cursor: pointer;
+    opacity: 0.65;
+    transition: opacity 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.gallery-thumb:hover,
+.gallery-thumb.active {
+    opacity: 1;
+    border-color: var(--electric-lime);
+}
+
+.gallery-thumb:focus-visible {
+    outline: 2px solid var(--electric-cyan);
+    outline-offset: 3px;
+}
+
+.gallery-thumb img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.gallery-thumb span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px 8px;
+    background: linear-gradient(
+        to top,
+        rgba(11, 13, 23, 0.95),
+        transparent
+    );
+    color: var(--pure-white);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.gallery-note {
+    margin-top: 25px;
+    margin-bottom: 0;
+    color: var(--soft-lavender);
+    font-size: 0.8rem;
+    opacity: 0.75;
+}
+
+/* ==================================
+   17. GALLERY RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+    .frequency-gallery {
+        padding: 80px 0;
+    }
+
+    .gallery-caption {
+        bottom: 30px;
+        left: 35px;
+    }
+
+    .gallery-thumbnails {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .frequency-gallery {
+        padding: 65px 0;
+    }
+
+    .gallery-heading {
+        margin-bottom: 35px;
+    }
+
+    .gallery-title {
+        font-size: 2.7rem;
+        letter-spacing: -1px;
+    }
+
+    .gallery-description {
+        font-size: 1rem;
+    }
+
+    .gallery-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .gallery-caption {
+        bottom: 20px;
+        left: 20px;
+        right: 55px;
+    }
+
+    .gallery-counter {
+        font-size: 0.65rem;
+        margin-bottom: 6px;
+    }
+
+    .gallery-caption h3 {
+        font-size: 1.35rem;
+        margin-bottom: 5px;
+    }
+
+    .gallery-caption p {
+        font-size: 0.75rem;
+        line-height: 1.4;
+    }
+
+    .gallery-control {
+        width: 12%;
+    }
+
+    .gallery-thumbnails {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .gallery-thumb span {
+        font-size: 0.6rem;
+        letter-spacing: 0.5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-control,
+    .gallery-thumb {
+        transition: none;
+    }
+}
+
+/* ==================================
+   18. LOCATION SECTION
+   ================================== */
+
+.frequency-location {
+    background-color: var(--midnight-navy);
+    padding: 110px 0;
+}
+
+/* Location heading */
+
+.location-title {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--pure-white);
+    margin-bottom: 25px;
+}
+
+.location-description {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--soft-lavender);
+    margin-bottom: 45px;
+    max-width: 470px;
+}
+
+/* Location details */
+
+.location-details {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-bottom: 40px;
+}
+
+.location-detail {
+    border-left: 2px solid var(--holographic-purple);
+    padding-left: 20px;
+}
+
+.location-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--holographic-purple);
+    margin-bottom: 10px;
+}
+
+.location-detail h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--pure-white);
+    margin-bottom: 6px;
+}
+
+.location-detail p {
+    font-size: 0.9rem;
+    color: var(--soft-lavender);
+    margin-bottom: 0;
+}
+
+/* Location button */
+
+.location-button {
+    display: inline-block;
+    padding: 14px 28px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* Map container */
+
+.location-map {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color: var(--surface-navy);
+}
+
+.location-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.map-caption {
+    margin-top: 15px;
+    margin-bottom: 0;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: var(--soft-lavender);
+    opacity: 0.75;
+}
+
+/* ==================================
+   19. LOCATION RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+    .frequency-location {
+        padding: 80px 0;
+    }
+
+    .location-map {
+        height: 400px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .frequency-location {
+        padding: 65px 0;
+    }
+
+    .location-title {
+        font-size: 2.7rem;
+        letter-spacing: -1px;
+    }
+
+    .location-description {
+        font-size: 1rem;
+        margin-bottom: 35px;
+    }
+
+    .location-details {
+        gap: 25px;
+    }
+
+    .location-map {
+        height: 320px;
+    }
+
+    .location-button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ==================================
+   20. CONTACT SECTION
+   ================================== */
+
+.frequency-contact {
+    background-color: var(--surface-navy);
+    padding: 110px 0;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.contact-title {
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    color: var(--pure-white);
+    margin-bottom: 25px;
+}
+
+.contact-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--soft-lavender);
+    max-width: 550px;
+    margin: 0 auto 35px;
+}
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 30px;
+}
+
+.contact-note {
+    font-size: 0.75rem;
+    color: var(--soft-lavender);
+    opacity: 0.7;
+    margin-top: 20px;
+}
+
+.contact-placeholder {
+    color: var(--electric-lime);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+/* ==================================
+   21. FOOTER
+   ================================== */
+
+.frequency-footer {
+    background-color: var(--midnight-navy);
+    padding: 75px 0 25px;
+}
+
+.footer-main {
+    padding-bottom: 65px;
+}
+
+/* Footer identity */
+
+.footer-logo {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 25px;
+}
+
+.footer-tagline {
+    color: var(--pure-white);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.footer-event {
+    font-size: 0.85rem;
+    line-height: 1.8;
+    color: var(--soft-lavender);
+    margin-bottom: 0;
+}
+
+/* Footer navigation */
+
+.footer-heading {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--pure-white);
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 14px;
+}
+
+.footer-links a {
+    color: var(--soft-lavender);
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--electric-lime);
+}
+
+/* Social media icons */
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: var(--pure-white);
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background-color: var(--electric-lime);
+    color: var(--midnight-navy);
+    border-color: var(--electric-lime);
+}
+
+.footer-socials a:focus-visible {
+    outline: 2px solid var(--electric-cyan);
+    outline-offset: 3px;
+}
+
+.footer-social-note {
+    font-size: 0.7rem;
+    line-height: 1.6;
+    color: var(--soft-lavender);
+    opacity: 0.7;
+    margin-top: 18px;
+}
+
+/* Footer bottom */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-bottom p {
+    color: var(--soft-lavender);
+    font-size: 0.75rem;
+    margin-bottom: 0;
+}
+
+/* ==================================
+   22. CONTACT + FOOTER RESPONSIVE
+   ================================== */
+
+@media (max-width: 991.98px) {
+    .frequency-contact {
+        padding: 80px 0;
+    }
+
+    .frequency-footer {
+        padding-top: 65px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .frequency-contact {
+        padding: 65px 0;
+    }
+
+    .contact-title {
+        font-size: 2.7rem;
+        letter-spacing: -1px;
+    }
+
+    .contact-description {
+        font-size: 1rem;
+    }
+
+    .frequency-footer {
+        padding: 55px 0 25px;
+    }
+
+    .footer-logo {
+        width: 180px;
+    }
+
+    .footer-main {
+        padding-bottom: 45px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-links a,
+    .footer-socials a {
+        transition: none;
+    }
+}
